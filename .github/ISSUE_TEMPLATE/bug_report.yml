@@ -1,0 +1,37 @@
+name: Bug report
+description: Xcope kept the wrong tests, ran everything unexpectedly, or crashed
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Which tests ran, and which did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: changed
+    attributes:
+      label: Changed files
+      description: The files the pull request changed (or the list you passed with --changed-files).
+      render: text
+  - type: textarea
+    id: output
+    attributes:
+      label: Xcope output
+      description: Output of `xcope ... --dry-run --json`, or the `[xcope]` lines from the Xcode Cloud log. Remove anything private.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: layout
+    attributes:
+      label: Project layout
+      description: Xcode project, local Swift packages, Tuist (single or multi-project), test plan or scheme, and how the relevant targets depend on each other.
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      placeholder: "Xcope 0.1.0, Xcode 16.2, Tuist 4.39"
+    validations:
+      required: true

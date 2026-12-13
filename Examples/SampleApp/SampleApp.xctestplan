@@ -1,0 +1,48 @@
+{
+  "configurations" : [
+    {
+      "id" : "8F2C1B6A-0D7E-4C1F-9E5B-3A7D2C9B1E01",
+      "name" : "Default",
+      "options" : {}
+    }
+  ],
+  "defaultOptions" : {},
+  "testTargets" : [
+    {
+      "target" : {
+        "containerPath" : "container:SampleApp.xcodeproj",
+        "identifier" : "9FB21D19DB1BDBE592FAAC71",
+        "name" : "AppTests"
+      }
+    },
+    {
+      "target" : {
+        "containerPath" : "container:Packages\/Core",
+        "identifier" : "NetworkTests",
+        "name" : "NetworkTests"
+      }
+    },
+    {
+      "target" : {
+        "containerPath" : "container:Packages\/Core",
+        "identifier" : "CoreTests",
+        "name" : "CoreTests"
+      }
+    },
+    {
+      "target" : {
+        "containerPath" : "container:Packages\/Features",
+        "identifier" : "FeatureHomeTests",
+        "name" : "FeatureHomeTests"
+      }
+    },
+    {
+      "target" : {
+        "containerPath" : "container:Packages\/Features",
+        "identifier" : "FeatureSettingTests",
+        "name" : "FeatureSettingTests"
+      }
+    }
+  ],
+  "version" : 1
+}

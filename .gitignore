@@ -1,0 +1,8 @@
+.build/
+.swiftpm/
+xcuserdata/
+*.xcresult
+dist/
+# Private material for the author's blog posts, not part of the project
+docs/captures/
+docs/diagrams/

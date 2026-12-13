@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace
+   version = "1.0">
+   <Group
+      location = "group:Projects"
+      name = "Projects">
+      <FileRef
+         location = "group:App/App.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Core/Core.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:DesignSystem/DesignSystem.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Domain/Domain.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:FeatureHome/FeatureHome.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:FeatureProfile/FeatureProfile.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:FeatureSettings/FeatureSettings.xcodeproj">
+      </FileRef>
+      <FileRef
+         location = "group:Network/Network.xcodeproj">
+      </FileRef>
+   </Group>
+</Workspace>

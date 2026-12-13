@@ -1,0 +1,48 @@
+{
+  "configurations": [
+    {
+      "id": "8B1F0C9E-1A2B-4C3D-8E4F-5A6B7C8D9E01",
+      "name": "Default",
+      "options": {}
+    }
+  ],
+  "defaultOptions": {},
+  "testTargets": [
+    {
+      "target": {
+        "containerPath": "container:LinearChain.xcodeproj",
+        "identifier": "3B217CB9DC5D94A0C1F6477D",
+        "name": "AppTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:LinearChain.xcodeproj",
+        "identifier": "449F3DF05FAB250C35FEC2BF",
+        "name": "FeatureTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:LinearChain.xcodeproj",
+        "identifier": "2BD5E1857B96D22CA945EC68",
+        "name": "DomainTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:LinearChain.xcodeproj",
+        "identifier": "041D635B76FA922023B2700F",
+        "name": "DataTests"
+      }
+    },
+    {
+      "target": {
+        "containerPath": "container:LinearChain.xcodeproj",
+        "identifier": "D3C3ACFF5D28B59974E3E79F",
+        "name": "CoreTests"
+      }
+    }
+  ],
+  "version": 1
+}
