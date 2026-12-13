@@ -1,6 +1,6 @@
 import Domain
 import DesignSystem
-import Network
+import Networking
 
 public enum FeatureProfile {
     public static let name = "FeatureProfile"

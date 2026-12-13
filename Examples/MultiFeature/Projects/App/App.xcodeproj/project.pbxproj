@@ -8,10 +8,10 @@
 
 /* Begin PBXBuildFile section */
 		10FCB9050A9291A76B8507E3 /* FeatureProfile.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 249D69DD7ADFBF68687EE4FE /* FeatureProfile.framework */; };
-		3BD59442555FBD7257E9AC6A /* Network.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 1AF21D914DAEAEB24E77A223 /* Network.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		3EC2B2FFCC3ED552AAD38996 /* FeatureSettings.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 00B67B2EF198A36118148D78 /* FeatureSettings.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		5A9AE584888543AE3D43DE20 /* FeatureHome.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = F21DC495C88D1B2199D6F8B4 /* FeatureHome.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		5B67FACC19DF41612D534112 /* FeatureProfile.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 249D69DD7ADFBF68687EE4FE /* FeatureProfile.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		60AAF357F8AA260320149EAC /* Networking.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 04549A661944E62053C22EBC /* Networking.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		6BBFFFC4A20F0DB9E7B30A4C /* App.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE2FDE9983B290852737837A /* App.swift */; };
 		70F3CF0BB9F240B2A59853E0 /* DesignSystem.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = E9369BFA2C65412102538303 /* DesignSystem.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		791E438F57DB6775DD4A8170 /* Domain.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 6BEB75E9463ACE494A73BD36 /* Domain.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
@@ -54,7 +54,7 @@
 				5A9AE584888543AE3D43DE20 /* FeatureHome.framework in Embed Frameworks */,
 				5B67FACC19DF41612D534112 /* FeatureProfile.framework in Embed Frameworks */,
 				3EC2B2FFCC3ED552AAD38996 /* FeatureSettings.framework in Embed Frameworks */,
-				3BD59442555FBD7257E9AC6A /* Network.framework in Embed Frameworks */,
+				60AAF357F8AA260320149EAC /* Networking.framework in Embed Frameworks */,
 			);
 			name = "Embed Frameworks";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -64,8 +64,8 @@
 /* Begin PBXFileReference section */
 		00B67B2EF198A36118148D78 /* FeatureSettings.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = FeatureSettings.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		01E1AA015F9EE84780DE15E5 /* App-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "App-Info.plist"; sourceTree = "<group>"; };
+		04549A661944E62053C22EBC /* Networking.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Networking.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		05C205C150A8B60F0BF50551 /* AppTests-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "AppTests-Info.plist"; sourceTree = "<group>"; };
-		1AF21D914DAEAEB24E77A223 /* Network.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Network.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		249D69DD7ADFBF68687EE4FE /* FeatureProfile.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = FeatureProfile.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		514C6A786251DDEC6B3DFF77 /* Core.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Core.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		571E08A9083FD4334E4B7D06 /* App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = App.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -160,7 +160,7 @@
 				F21DC495C88D1B2199D6F8B4 /* FeatureHome.framework */,
 				249D69DD7ADFBF68687EE4FE /* FeatureProfile.framework */,
 				00B67B2EF198A36118148D78 /* FeatureSettings.framework */,
-				1AF21D914DAEAEB24E77A223 /* Network.framework */,
+				04549A661944E62053C22EBC /* Networking.framework */,
 			);
 			name = Products;
 			sourceTree = "<group>";

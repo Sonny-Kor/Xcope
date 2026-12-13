@@ -4,6 +4,15 @@ All notable changes are listed here. The format follows [Keep a Changelog](https
 
 ## [Unreleased]
 
+### Fixed
+
+- MultiFeature example: renamed the `Network` module to `Networking`. A framework named `Network` shadows Apple's `Network.framework` at test time, so every test runner crashed on launch.
+
+### Added
+
+- Example modules now carry realistic amounts of code and tests (`Scripts/fill-example-modules.py`), so the examples show real build and test time.
+- `Scripts/benchmark-examples.sh` measures each example scenario with and without Xcope from a clean build. It replaces `Scripts/measure-local.sh`.
+
 ## [0.1.0]
 
 ### Added

@@ -54,9 +54,9 @@
 Xcode Cloud rebuilds your whole workspace and runs every test on every pull request, even when the PR only touches a README. Xcope runs in `ci_post_clone.sh`, reads the PR's `git diff`, walks your target dependency graph backwards, and edits the scheme (or test plan) so `xcodebuild` builds and tests only the affected targets. Your workflow settings stay untouched.
 
 ```text
-PR changes Network
-  → affected: Network, FeatureProfile, App
-  → tests run: NetworkTests, FeatureProfileTests, AppTests
+PR changes Networking
+  → affected: Networking, FeatureProfile, App
+  → tests run: NetworkingTests, FeatureProfileTests, AppTests
   → skipped: CoreTests, DomainTests, DesignSystemTests, FeatureHomeTests, FeatureSettingsTests
 ```
 
@@ -64,7 +64,7 @@ PR changes Network
 
 - **One script, no workflow changes.** Drop `ci_post_clone.sh` into `ci_scripts/` and you are done.
 - **Understands real project layouts.** Xcode projects, local Swift packages, test plans, and Tuist multi-project workspaces.
-- **Explains every decision.** The log shows why each target was kept, as a chain like `Network → FeatureProfile → App`.
+- **Explains every decision.** The log shows why each target was kept, as a chain like `Networking → FeatureProfile → App`.
 - **Safe by default.** Anything it cannot reason about runs the full suite, and it never fails your build.
 - **No dependencies.** A single Swift binary that only uses `git`, `plutil` and `swift`, all present on Xcode Cloud.
 
@@ -98,14 +98,14 @@ More detail in [docs/how-it-works.md](docs/how-it-works.md).
 
 ### Multiple features
 
-Three feature modules share `Domain`, `DesignSystem` and `Network`, each in its own Tuist project. A change in one feature never runs another feature's tests. [Examples/MultiFeature](Examples/MultiFeature)
+Three feature modules share `Domain`, `DesignSystem` and `Networking`, each in its own Tuist project. A change in one feature never runs another feature's tests. [Examples/MultiFeature](Examples/MultiFeature)
 
 ![Multi-feature example](docs/images/multi-feature.png)
 
 | Changed file | Tests Xcope keeps |
 | --- | --- |
 | `Projects/FeatureProfile/Sources/FeatureProfile.swift` | FeatureProfileTests, AppTests |
-| `Projects/Network/Sources/Network.swift` | NetworkTests, FeatureProfileTests, AppTests |
+| `Projects/Networking/Sources/Networking.swift` | NetworkingTests, FeatureProfileTests, AppTests |
 | `Projects/DesignSystem/Sources/DesignSystem.swift` | DesignSystemTests, 3 feature tests, AppTests |
 | `Projects/FeatureSettings/Tests/FeatureSettingsTests.swift` | FeatureSettingsTests |
 | `Tuist/ProjectDescriptionHelpers/Module.swift` | everything (full run) |

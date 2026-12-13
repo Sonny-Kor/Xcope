@@ -45,13 +45,13 @@ Each changed file is mapped to the targets that own it. When rules overlap (a pa
 
 ## 4. Reverse walk
 
-A change in `Network` can break what uses `Network`, never what `Network` uses. Xcope reverses every edge and runs a breadth-first search from the owners. Every target reached is affected. For each one it remembers the previous step, which is how the report explains its decision:
+A change in `Networking` can break what uses `Networking`, never what `Networking` uses. Xcope reverses every edge and runs a breadth-first search from the owners. Every target reached is affected. For each one it remembers the previous step, which is how the report explains its decision:
 
 ```text
 Affected targets: 3
-  Network         (Network)
-  NetworkTests    (Network → NetworkTests)
-  FeatureProfile  (Network → FeatureProfile)
+  Networking         (Networking)
+  NetworkingTests    (Networking → NetworkingTests)
+  FeatureProfile  (Networking → FeatureProfile)
 ```
 
 ![Multi-feature example](images/multi-feature.png)
@@ -66,7 +66,7 @@ Affected targets: 3
 </BuildActionEntry>
 <Testables>
   <TestableReference skipped = "NO">           <!-- only affected tests remain -->
-    <BuildableReference BlueprintName = "NetworkTests" ... />
+    <BuildableReference BlueprintName = "NetworkingTests" ... />
   </TestableReference>
 </Testables>
 ```

@@ -1,12 +1,12 @@
 # MultiFeature
 
-Three features (`FeatureHome`, `FeatureProfile`, `FeatureSettings`) on top of shared modules (`Domain`, `DesignSystem`, `Network`, `Core`). Each module is its own Tuist project under `Projects/`, which is the layout where Xcope has to infer cross-project dependencies from linked frameworks. Tests run through the generated `MultiFeature-Workspace` scheme, with no test plan.
+Three features (`FeatureHome`, `FeatureProfile`, `FeatureSettings`) on top of shared modules (`Domain`, `DesignSystem`, `Networking`, `Core`). Each module is its own Tuist project under `Projects/`, which is the layout where Xcope has to infer cross-project dependencies from linked frameworks. Tests run through the generated `MultiFeature-Workspace` scheme, with no test plan.
 
 ```text
 App → FeatureHome     → Domain, DesignSystem
-    → FeatureProfile  → Domain, DesignSystem, Network
+    → FeatureProfile  → Domain, DesignSystem, Networking
     → FeatureSettings → DesignSystem
-Domain, DesignSystem, Network → Core
+Domain, DesignSystem, Networking → Core
 ```
 
 A change in one feature never runs another feature's tests; a change in a shared module runs every feature that uses it.
@@ -14,7 +14,7 @@ A change in one feature never runs another feature's tests; a change in a shared
 ```bash
 # from the repository root
 swift build -c release
-echo Projects/Network/Sources/Network.swift | .build/release/xcope \
+echo Projects/Networking/Sources/Networking.swift | .build/release/xcope \
   --root Examples/MultiFeature --base HEAD --scheme MultiFeature-Workspace --changed-files - --dry-run
 ```
 
